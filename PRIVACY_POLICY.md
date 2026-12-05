@@ -1,8 +1,8 @@
 # Privacy Policy for Drivve Launcher
 
-**Effective date:** <!-- TODO: set a date, e.g. December 5, 2026 -->
-**Developer:** Expanded Labs <!-- TODO: confirm legal entity/developer name -->
-**Contact:** <!-- TODO: support email, e.g. support@expandedlabs.com -->
+**Effective date:** December 5, 2026
+**Developer:** Expanded Labs 
+**Contact:** expandedlabs@gmail.com
 
 Drivve Launcher ("the app") is developed by Expanded Labs ("we", "us"). This policy explains how the app handles data.
 
@@ -65,4 +65,4 @@ If this policy changes, the updated version will be posted at this URL with a re
 
 ## Contact
 
-Questions about this policy: <!-- TODO: contact email -->
+Questions about this policy: expandedlabs@gmail.com
