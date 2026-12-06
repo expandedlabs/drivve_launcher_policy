@@ -46,8 +46,8 @@ The app requests the following permissions, each used only for the feature descr
 | Notification access | Read notification metadata to provide media playback controls and to confirm active navigation. This data is processed on-device only and is never stored or transmitted. |
 | Display over other apps | Show the optional floating quick-access icon. |
 | Notifications | Show the ongoing drive timer notification. |
-| Query installed apps | Populate the app picker so you can add your own app shortcuts to the grid. |
-| Exact alarm / foreground service | Keep the drive timer accurate while the app runs in the background. |
+| Package visibility (declared app queries, no permission required) | Populate the app picker so you can add your own app shortcuts to the grid. Android's scoped package-visibility mechanism lets the app see only launchable apps — it never enumerates or stores the full package list. |
+| Foreground service (connected device) | Keep the drive timer and Bluetooth session tracking running while the app is in the background. |
 
 All permissions are optional in the sense that the app's core grid launcher works without them; features degrade gracefully until granted.
 
